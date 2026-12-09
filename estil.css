@@ -1,0 +1,110 @@
+/* ============================================
+   🌲 TEMA BOSC
+   Canvia els colors d'aquí dalt i
+   tota la web canviarà de cop! 🎨
+   ============================================ */
+
+:root {
+  --fons: #fa0000;        /* el color del fons de la pàgina */
+  --principal: #2d6a4f;   /* títols i botons */
+  --secundari: #95d5b2;   /* detalls i vores */
+  --text: #77ffc6;        /* les lletres */
+  --caixa: #ffffff;       /* el fons de les targetes */
+  --lletra: "Trebuchet MS", "Comic Sans MS", sans-serif;
+}
+
+/* body = tota la pàgina */
+body {
+  background-color: var(--fons);
+  color: var(--text);
+  font-family: var(--lletra);
+  font-size: 18px;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Els títols */
+h1 {
+  color: var(--principal);
+  font-size: 40px;
+}
+
+h2 {
+  color: var(--principal);
+}
+
+/* Els enllaços */
+a {
+  color: var(--principal);
+  font-weight: bold;
+}
+
+/* La part de baix de tot */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+.fulla {
+  border: 9px solid palegreen;
+}
+
+/* ============================================
+   🃏 LLIÇÓ 6: CAIXES I TARGETES
+   Enganxa això AL FINAL del teu estil.css
+   ============================================ */
+
+/* main = el contingut del mig. El fem no gaire ample i centrat */
+main {
+  max-width: 1000px;
+  margin: 0 auto;         /* auto = centrat */
+  padding: 0 16px;
+}
+
+/* La capçalera de dalt de tot */
+.capcalera {
+  text-align: center;
+  padding: 30px 16px;
+}
+
+/* Una targeta = una caixa bonica */
+.targeta {
+  background-color: var(--caixa);
+  border: 3px solid var(--secundari);   /* la vora */
+  border-radius: 20px;                  /* cantonades rodones */
+  padding: 20px;                        /* espai de DINS */
+  margin-bottom: 20px;                  /* espai de FORA */
+  box-shadow: 0 6px 0 var(--secundari); /* ombra */
+}
+
+/* El títol de dins una targeta, sense tant d'espai a dalt */
+.targeta h2 {
+  margin-top: 0;
+}
+
+/* Una branca de l'arbre */
+.branca {
+  margin-bottom: 40px;
+}
+
+/* Una fulla = una cosa que he après */
+.fulla {
+  background-color: var(--caixa);
+  border-left: 10px solid var(--principal);
+  border-radius: 27px;
+  padding: 16px 20px;
+  margin-bottom: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+.fulla h3 {
+  margin: 0 0 8px 0;
+  color: var(--principal);
+}
+
+/* La data de la fulla, petita i una mica transparent */
+.data {
+  font-size: 14px;
+  margin: 0,2;
+  opacity: 0.7;
+}
