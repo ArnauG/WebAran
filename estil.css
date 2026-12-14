@@ -9,7 +9,7 @@
   --principal: #000000;   /* títols i botons */
   --secundari: #076533;   /* detalls i vores */
   --text: #77ffc6;        /* les lletres */
-  --caixa: #ffffff00;       /* el fons de les targetes */
+  --caixa: #ffffff4e;       /* el fons de les targetes */
   --lletra: "Trebuchet MS", "Comic Sans MS", sans-serif;
 }
 
@@ -129,6 +129,7 @@ main {
   text-decoration: none;       /* treu la ratlla de sota */
   padding: 8px 16px;
   border-radius: 999px;        /* forma de píndola */
+  background-color: var(--secundari);
 }
 
 /* hover = quan el ratolí passa per sobre */
@@ -154,6 +155,17 @@ main {
   transform: translateY(-6px) rotate(-1deg);
 }
 
+.botonRaro {
+    font-size: 28px;
+    font-weight: bold;
+    padding: 20px 45px;
+    min-width: 300px;
+    min-height: 90px;
+    cursor: pointer;
+    border: 3px solid black;
+    border-radius: 12px;
+    background: #ffd43b;
+}
 /* Al mòbil, el títol més petit */
 @media (max-width: 600px) {
   h1 {
