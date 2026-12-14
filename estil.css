@@ -108,3 +108,55 @@ main {
   margin: 0,2;
   opacity: 0.7;
 }
+
+/* ============================================
+   🧭 LLIÇÓ 7: MENÚ I GRAELLA
+   Enganxa això AL FINAL del teu estil.css
+   ============================================ */
+
+/* El menú de dalt: els enllaços en fila */
+.menu {
+  display: flex;               /* flex = posa les coses en fila */
+  flex-wrap: wrap;             /* si no hi caben, baixen a sota */
+  justify-content: center;     /* centrades */
+  gap: 12px;                   /* espai entre elles */
+  padding: 14px;
+  background-color: var(--principal);
+}
+
+.menu a {
+  color: var(--caixa);
+  text-decoration: none;       /* treu la ratlla de sota */
+  padding: 8px 16px;
+  border-radius: 999px;        /* forma de píndola */
+}
+
+/* hover = quan el ratolí passa per sobre */
+.menu a:hover {
+  background-color: var(--secundari);
+  color: var(--text);
+}
+
+/* Les fulles en graella: tantes columnes com hi càpiguen */
+.fulles {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+/* Les fulles fan un saltet quan hi passes per sobre */
+.fulla {
+  margin-bottom: 0;            /* ara l'espai el posa el gap */
+  transition: transform 0.2s;
+}
+
+.fulla:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+/* Al mòbil, el títol més petit */
+@media (max-width: 600px) {
+  h1 {
+    font-size: 30px;
+  }
+}
