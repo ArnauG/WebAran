@@ -6,10 +6,10 @@
 
 :root {
   --fons: #fa0000;        /* el color del fons de la pàgina */
-  --principal: #2d6a4f;   /* títols i botons */
+  --principal: #53c18f;   /* títols i botons */
   --secundari: #95d5b2;   /* detalls i vores */
   --text: #77ffc6;        /* les lletres */
-  --caixa: #ffffff;       /* el fons de les targetes */
+  --caixa: #ffffff00;       /* el fons de les targetes */
   --lletra: "Trebuchet MS", "Comic Sans MS", sans-serif;
 }
 
