@@ -8,7 +8,7 @@
   --fons: #61ead78f;        /* el color del fons de la pàgina */
   --principal: #000000;   /* títols i botons */
   --secundari: #076533;   /* detalls i vores */
-  --text: #009657;        /* les lletres */
+  --text: #00683c;        /* les lletres */
   --caixa: #ffffff4e;       /* el fons de les targetes */
   --lletra: "Trebuchet MS", "Comic Sans MS", sans-serif;
 }
@@ -172,4 +172,4 @@ main {
     font-size: 30px;
   }
 }
-grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));∫
+grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
