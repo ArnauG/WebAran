@@ -1,116 +1,83 @@
 <!DOCTYPE html>
 <html lang="ca">
 <head>
-     <link rel="stylesheet" href="estil.css">
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <style>
-h1 {
-  color: rgb(0, 0, 0);
-}
-</style>
-  <title>El meu arbre del coneixement</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="L'arbre del coneixement de l'Aran: apunts i aprenentatges.">
+  <title>El meu arbre | El web de l'Aran</title>
+  <link rel="stylesheet" href="estil.css">
 </head>
 <body>
-  <nav class="menu">
-    <a href="index.html">🏠 Inici</a>
-    <a href="arbre.html">🌳 El meu arbre</a>
-  </nav>
-
-  <header class="capcalera">
-    <h1>🌱 El meu arbre del coneixement</h1>
-    <p>Cada branca és una assignatura. Cada fulla és una cosa que he après.</p>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">Aran<span>.</span></a>
+      <nav class="main-nav" aria-label="Navegació principal">
+        <a href="index.html">🏠 Inici</a>
+        <a class="active" href="arbre.html">🌳 El meu arbre</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <!-- 🌿 BRANCA: Matemàtiques -->
-    <section class="branca">
-      <h2>🔢 Matemàtiques</h2>
-      <div class="fulles">
-
-        <!-- 🍃 FULLA: copia des d'aquí... -->
-        <article class="fulla">
-          <p class="data">DATA</p>
-          <h3>Matemàtiques</h3>
-          <p>EXPLICA-HO AMB LES TEVES PARAULES.</p>
-        </article>
-        <!-- ...fins aquí per fer una fulla nova -->
-
-      </div>
+  <main class="container">
+    <section class="page-intro">
+      <p class="eyebrow">El meu espai d'aprenentatge</p>
+      <h1>🌱 El meu arbre del coneixement</h1>
+      <p>Cada branca és una assignatura. Cada fulla és una cosa que he après.</p>
     </section>
 
-    <!-- 🌿 BRANCA: Ciències -->
-    <section class="branca">
-      <h2>🔬 Ciències</h2>
-      <div class="fulles">
-        <article class="fulla">
-          <p class="data">9-12-26</p>
-          <h3>Ciencies</h3>
-          <p>Certes reaccions que passen al escalfar, altres exotermiques... i 
-            Tema 3 combustions etc,
-          </p>
-        </article>
-      </div>
+    <section class="subject-grid" aria-label="Apunts per assignatura">
+      <article class="subject-card">
+        <div class="subject-top"><span class="subject-emoji">🔢</span><span class="tag">Matemàtiques</span></div>
+        <h2>Matemàtiques</h2>
+        <p class="entry-date">Data: pendent d'afegir</p>
+        <h3>Un nou aprenentatge</h3>
+        <p>Explica-ho amb les teves paraules. Escriu aquí què has après i afegeix-hi algun exemple.</p>
+      </article>
+
+      <article class="subject-card">
+        <div class="subject-top"><span class="subject-emoji">🔬</span><span class="tag">Ciències</span></div>
+        <h2>Ciències</h2>
+        <p class="entry-date">9 de desembre de 2026</p>
+        <h3>Reaccions químiques i combustió</h3>
+        <p>Algunes reaccions es produeixen quan escalfem substàncies. També hem après què són les reaccions exotèrmiques i hem començat el tema de les combustions.</p>
+      </article>
+
+      <article class="subject-card">
+        <div class="subject-top"><span class="subject-emoji">📚</span><span class="tag">Llengua</span></div>
+        <h2>Llengua</h2>
+        <p class="entry-date">Data: pendent d'afegir</p>
+        <h3>Un nou aprenentatge</h3>
+        <p>Escriu un títol i explica amb les teves paraules què has après a classe.</p>
+      </article>
     </section>
 
-    <!-- 🌿 BRANCA: Llengua -->
-    <section class="branca">
-      <h2>📚 Llengua</h2>
-      <div class="fulles">
-        <article class="fulla">
-          <p class="data">DATA</p>
-          <h3>TÍTOL DEL QUE HAS APRÈS</h3>
-          <p>EXPLICA-HO AMB LES TEVES PARAULES.</p>
-        </article>
+    <section class="about-panel">
+      <div>
+        <p class="eyebrow">Sobre aquest web</p>
+        <h2>Hola! Sóc l'Aran 👋</h2>
+        <p>Aquest és el meu web. Aquí guardo projectes, interessos i coses que vaig aprenent.</p>
+      </div>
+      <div>
+        <h3>Coses que m'agraden</h3>
+        <ul class="clean-list">
+          <li>🎨 Dibuixar i crear</li>
+          <li>⚽ Fer activitats i jugar</li>
+          <li>📚 Aprendre coses noves</li>
+        </ul>
+        <h3>Webs que m'agraden</h3>
+        <ul class="clean-list">
+          <li><a class="text-link" href="https://www.edu365.cat/" target="_blank" rel="noopener noreferrer">Edu365 ↗</a></li>
+          <li><a class="text-link" href="https://ca.wikipedia.org/" target="_blank" rel="noopener noreferrer">La Viquipèdia ↗</a></li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer>Fet amb ❤️ per Aran</footer>
-</body>
-<header class="capcalera">
-    <h1>Hola! Sóc l'Aran 👋</h1>
-    <p>Aquest és el meu web. Aquí guardo <strong>tot el que aprenc</strong>.</p>
-  </header>
-
-  <main>
-    <section class="targeta">
-      <h2>Sobre mi</h2>
-      <p>Tinc <strong>11 anys</strong> i faig <em>3r</em> d'ESO (9th grade).</p>
-      <p>Quan sigui gran vull ser... no ho sé!</p>
-    </section>
-
-    <section class="targeta">
-      <h2>Coses que m'agraden</h2>
-      
-      <ul>
-        <li>🎨 COSA 1</li>
-        <li>⚽ COSA 2</li>
-        <li>📚 COSA 3</li>
-      </ul>
-    </section>
-
-    <section class="targeta">
-      <h2>El meu top 3 de llibres o pel·lícules</h2>
-      
-        <li>EL PRIMER</li>
-        <li>EL SEGON</li>
-        <li>EL TERCER</li>
-      </ol>
-    </section>
-
-    <section class="targeta">
-      <h2>Webs que m'agraden</h2>
-      <ul>
-        <li><a href="https://www.edu365.cat" target="_blank">Edu365</a></li>
-        <li><a href="https://ca.wikipedia.org" target="_blank">La Viquipèdia</a></li>
-      </ul>
-    </section>
-  </main>
-
-  <footer>Fet amb ❤️ per Aris</footer>
-  <h5>Coses que m'agraden</h5>
-</body>
-</html>
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Fet amb ❤️ per Aran</span>
+      <a href="index.html">Torna a l'inici ↑</a>
+    </div>
+  </footer>
 </body>
 </html>

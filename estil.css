@@ -1,175 +1,435 @@
-/* ============================================
-   🌲 TEMA BOSC
-   Canvia els colors d'aquí dalt i
-   tota la web canviarà de cop! 🎨
-   ============================================ */
+/* ==================================================
+   ESTILS GENERALS — Web de l'Aran
+   Tots els estils del lloc són en aquest fitxer.
+   ================================================== */
 
 :root {
-  --fons: #61ead78f;        /* el color del fons de la pàgina */
-  --principal: #000000;   /* títols i botons */
-  --secundari: #076533;   /* detalls i vores */
-  --text: #00683c;        /* les lletres */
-  --caixa: #ffffff4e;       /* el fons de les targetes */
-  --lletra: "Trebuchet MS", "Comic Sans MS", sans-serif;
+  color-scheme: light;
+  --page: #f5f7fb;
+  --surface: #ffffff;
+  --ink: #20283a;
+  --muted: #667085;
+  --primary: #4967d5;
+  --primary-dark: #354fb5;
+  --accent: #e9edff;
+  --border: #e5e9f2;
+  --shadow: 0 12px 32px rgba(34, 48, 86, 0.07);
+  --radius: 18px;
+  --content-width: 1080px;
 }
 
-/* body = tota la pàgina */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
 body {
-  background-color: var(--fons);
-  color: var(--text);
-  font-family: var(--lletra);
-  font-size: 18px;
-  line-height: 1.6;
   margin: 0;
+  background: var(--page);
+  color: var(--ink);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
 }
 
-/* Els títols */
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-dark);
+  text-decoration: underline;
+}
+
+a:focus-visible {
+  outline: 3px solid #aab8ff;
+  outline-offset: 4px;
+  border-radius: 4px;
+}
+
+.container {
+  width: min(var(--content-width), calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(255, 255, 255, 0.94);
+  border-bottom: 1px solid var(--border);
+  backdrop-filter: blur(12px);
+}
+
+.header-inner,
+.main-nav,
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.header-inner {
+  min-height: 72px;
+  gap: 24px;
+}
+
+.brand {
+  color: var(--ink);
+  font-size: 1.45rem;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+}
+
+.brand span {
+  color: var(--primary);
+}
+
+.main-nav {
+  justify-content: flex-end;
+  gap: 8px;
+}
+
+.main-nav a {
+  padding: 9px 14px;
+  border-radius: 999px;
+  color: var(--muted);
+  font-size: 0.94rem;
+  font-weight: 650;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background: var(--accent);
+  color: var(--primary-dark);
+  text-decoration: none;
+}
+
+.hero {
+  margin-top: 38px;
+  padding: clamp(36px, 7vw, 76px);
+  overflow: hidden;
+  border: 1px solid #e1e7ff;
+  border-radius: 26px;
+  background: linear-gradient(135deg, #eef1ff 0%, #ffffff 68%, #f2f8ff 100%);
+  box-shadow: var(--shadow);
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: var(--primary);
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  color: var(--ink);
+  line-height: 1.2;
+}
+
 h1 {
-  color: var(--principal);
-  font-size: 40px;
+  margin-bottom: 16px;
+  font-size: clamp(2.2rem, 6vw, 3.8rem);
+  letter-spacing: -0.055em;
 }
 
 h2 {
-  color: var(--principal);
+  margin-bottom: 12px;
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  letter-spacing: -0.035em;
 }
 
-/* Els enllaços */
-a {
-  color: var(--principal);
-  font-weight: bold;
+h3 {
+  margin-bottom: 9px;
+  font-size: 1.18rem;
 }
 
-/* La part de baix de tot */
-footer {
-  text-align: center;
-  padding: 20px;
-  opacity: 0.7;
-}
-.fulla {
-  border: 9px solid palegreen;
+p {
+  margin: 0 0 14px;
 }
 
-/* ============================================
-   🃏 LLIÇÓ 6: CAIXES I TARGETES
-   Enganxa això AL FINAL del teu estil.css
-   ============================================ */
-
-/* main = el contingut del mig. El fem no gaire ample i centrat */
-main {
-  max-width: 1000px;
-  margin: 0 auto;         /* auto = centrat */
-  padding: 0 16px;
+.hero > p:not(.eyebrow) {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 1.12rem;
 }
 
-/* La capçalera de dalt de tot */
-.capcalera {
-  text-align: center;
-  padding: 30px 16px;
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 14px;
+  padding: 12px 19px;
+  border-radius: 999px;
+  background: var(--primary);
+  color: white;
+  font-weight: 750;
+  box-shadow: 0 7px 18px rgba(73, 103, 213, 0.2);
+  transition: transform 160ms ease, background 160ms ease;
 }
 
-/* Una targeta = una caixa bonica */
-.targeta {
-  background-color: var(--caixa);
-  border: 3px solid var(--secundari);   /* la vora */
-  border-radius: 20px;                  /* cantonades rodones */
-  padding: 20px;                        /* espai de DINS */
-  margin-bottom: 20px;                  /* espai de FORA */
-  box-shadow: 0 6px 0 var(--secundari); /* ombra */
+.button:hover {
+  transform: translateY(-2px);
+  background: var(--primary-dark);
+  color: white;
+  text-decoration: none;
 }
 
-/* El títol de dins una targeta, sense tant d'espai a dalt */
-.targeta h2 {
-  margin-top: 0;
+.section {
+  margin-block: 58px;
 }
 
-/* Una branca de l'arbre */
-.branca {
-  margin-bottom: 40px;
+.section-heading {
+  margin-bottom: 20px;
 }
 
-/* Una fulla = una cosa que he après */
-.fulla {
-  background-color: var(--caixa);
-  border-left: 10px solid var(--principal);
-  border-radius: 27px;
-  padding: 16px 20px;
-  margin-bottom: 16px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+.content-card,
+.small-card,
+.subject-card,
+.about-panel {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
 }
 
-.fulla h3 {
-  margin: 0 0 8px 0;
-  color: var(--principal);
-}
-
-/* La data de la fulla, petita i una mica transparent */
-.data {
-  font-size: 14px;
-  margin: 0,2;
-  opacity: 0.7;
-}
-
-/* ============================================
-   🧭 LLIÇÓ 7: MENÚ I GRAELLA
-   Enganxa això AL FINAL del teu estil.css
-   ============================================ */
-
-/* El menú de dalt: els enllaços en fila */
-.menu {
-  display: flex;               /* flex = posa les coses en fila */
-  flex-wrap: wrap;             /* si no hi caben, baixen a sota */
-  justify-content: center;     /* centrades */
-  gap: 12px;                   /* espai entre elles */
-  padding: 14px;
-  background-color: var(--principal);
-}
-
-.menu a {
-  color: var(--caixa);
-  text-decoration: none;       /* treu la ratlla de sota */
-  padding: 8px 16px;
-  border-radius: 999px;        /* forma de píndola */
-  background-color: var(--secundari);
-}
-
-/* hover = quan el ratolí passa per sobre */
-.menu a:hover {
-  background-color: var(--secundari);
-  color: var(--text);
-}
-
-/* Les fulles en graella: tantes columnes com hi càpiguen */
-.fulles {
+.content-card {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-  gap: 16px;
+  grid-template-columns: 58px 1fr;
+  gap: 22px;
+  padding: clamp(22px, 4vw, 34px);
 }
 
-/* Les fulles fan un saltet quan hi passes per sobre */
-.fulla {
-  margin-bottom: 0;            /* ara l'espai el posa el gap */
-  transition: transform 0.2s;
+.card-icon {
+  display: grid;
+  width: 52px;
+  height: 52px;
+  place-items: center;
+  border-radius: 15px;
+  background: var(--accent);
+  font-size: 1.55rem;
 }
 
-.fulla:hover {
-  transform: translateY(-6px) rotate(-1deg);
+.content-card p:last-child,
+.small-card p:last-child,
+.subject-card p:last-child {
+  margin-bottom: 0;
 }
 
-.botonRaro {
-    font-size: 28px;
-    font-weight: bold;
-    padding: 20px 45px;
-    min-width: 300px;
-    min-height: 90px;
-    cursor: pointer;
-    border: 3px solid black;
-    border-radius: 12px;
-    background: #ffd43b;
+.lead {
+  color: #47536a;
+  font-size: 1.05rem;
+  font-weight: 600;
 }
-/* Al mòbil, el títol més petit */
-@media (max-width: 600px) {
-  h1 {
-    font-size: 30px;
+
+.muted,
+.entry-date {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.small-card {
+  padding: 24px;
+}
+
+.small-card .card-icon {
+  margin-bottom: 18px;
+}
+
+.small-card p {
+  color: var(--muted);
+}
+
+.text-link {
+  font-weight: 750;
+}
+
+.page-intro {
+  padding: 62px 0 34px;
+}
+
+.page-intro h1 {
+  font-size: clamp(2rem, 5vw, 3.1rem);
+}
+
+.page-intro > p:last-child {
+  max-width: 650px;
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+.subject-card {
+  padding: 25px;
+}
+
+.subject-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.subject-emoji {
+  font-size: 1.8rem;
+}
+
+.tag {
+  padding: 5px 10px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--primary-dark);
+  font-size: 0.75rem;
+  font-weight: 750;
+}
+
+.subject-card h2 {
+  font-size: 1.4rem;
+}
+
+.subject-card h3 {
+  margin-top: 18px;
+  font-size: 1.05rem;
+}
+
+.entry-date {
+  margin-bottom: 0;
+}
+
+.about-panel {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  margin-block: 56px;
+  padding: clamp(24px, 5vw, 42px);
+}
+
+.clean-list {
+  margin: 0 0 24px;
+  padding: 0;
+  list-style: none;
+}
+
+.clean-list li {
+  margin: 7px 0;
+}
+
+.site-footer {
+  margin-top: 70px;
+  border-top: 1px solid var(--border);
+  background: #fff;
+}
+
+.footer-inner {
+  min-height: 76px;
+  gap: 18px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 760px) {
+  .card-grid,
+  .subject-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .about-panel {
+    grid-template-columns: 1fr;
+    gap: 18px;
   }
 }
-grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+
+@media (max-width: 540px) {
+  .container {
+    width: min(100% - 28px, var(--content-width));
+  }
+
+  .header-inner {
+    min-height: 66px;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding-block: 10px;
+    gap: 4px;
+  }
+
+  .brand {
+    width: 100%;
+    text-align: center;
+  }
+
+  .main-nav {
+    justify-content: center;
+    gap: 2px;
+  }
+
+  .main-nav a {
+    padding: 7px 10px;
+    font-size: 0.86rem;
+  }
+
+  .hero {
+    margin-top: 20px;
+    padding: 30px 23px;
+    border-radius: 20px;
+  }
+
+  .section {
+    margin-block: 42px;
+  }
+
+  .content-card {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .card-grid,
+  .subject-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-intro {
+    padding-top: 42px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 18px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
