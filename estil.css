@@ -243,6 +243,12 @@ p {
   gap: 18px;
 }
 
+@media (min-width: 761px) {
+  .card-grid-dues {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 .small-card {
   padding: 24px;
 }
@@ -267,7 +273,7 @@ p {
   font-size: clamp(2rem, 5vw, 3.1rem);
 }
 
-.page-intro > p:last-child {
+.page-intro > p:not(.eyebrow) {
   max-width: 650px;
   color: var(--muted);
   font-size: 1.1rem;
@@ -281,6 +287,7 @@ p {
 }
 
 .subject-card {
+  scroll-margin-top: 92px;
   padding: 25px;
 }
 
@@ -303,6 +310,27 @@ p {
   color: var(--primary-dark);
   font-size: 0.75rem;
   font-weight: 750;
+}
+
+a.tag:hover {
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+}
+
+.related-list {
+  margin-top: 14px;
+}
+
+#webs {
+  scroll-margin-top: 100px;
+}
+
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 6px;
 }
 
 .subject-card h2 {
@@ -347,6 +375,127 @@ p {
   gap: 18px;
   color: var(--muted);
   font-size: 0.9rem;
+}
+
+/* Pàgina de matemàtiques */
+.maths-panel {
+  padding: clamp(24px, 5vw, 42px);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+
+.maths-panel + .maths-panel {
+  margin-top: 28px;
+}
+
+.maths-panel h2 {
+  scroll-margin-top: 110px;
+}
+
+.maths-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: start;
+  margin-top: 26px;
+}
+
+.maths-topics ul {
+  margin: 0 0 24px;
+  padding-left: 20px;
+}
+
+.maths-topics li {
+  margin: 7px 0;
+}
+
+.video-projecte {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 18px;
+  border-radius: 14px;
+  background: #000;
+}
+
+.maths-photo {
+  margin: 0;
+}
+
+.maths-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 14px;
+}
+
+.maths-photo figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px 18px;
+  margin-top: 22px;
+}
+
+.photo-grid figure {
+  margin: 0;
+}
+
+.photo-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.photo-grid-sencera {
+  align-items: start;
+}
+
+.photo-grid-sencera img {
+  aspect-ratio: auto;
+  border: 1px solid var(--border);
+}
+
+.photo-grid-dues {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.aurp + .maths-panel,
+.grk + .maths-panel {
+  margin-top: 28px;
+}
+
+.photo-grid figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 760px) {
+  .photo-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.maths-back {
+  margin-block: 32px;
+}
+
+@media (max-width: 760px) {
+  .maths-layout {
+    grid-template-columns: 1fr;
+  }
 }
 
 @media (max-width: 760px) {
@@ -431,5 +580,85 @@ p {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
+  }
+}
+
+@media (max-width: 760px) {
+  .photo-grid-dues {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Botons grans de la pàgina principal */
+.hero-botons {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 28px;
+}
+
+.boto-gran {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 26px 28px;
+  border-radius: var(--radius);
+  background: var(--primary);
+  color: #fff;
+  text-decoration: none;
+  box-shadow: 0 8px 20px rgba(73, 103, 213, 0.25);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.boto-gran:hover {
+  background: var(--primary-dark);
+  color: #fff;
+  text-decoration: none;
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(73, 103, 213, 0.35);
+}
+
+.boto-gran:focus-visible {
+  outline: 3px solid var(--ink);
+  outline-offset: 3px;
+}
+
+.boto-gran strong,
+.boto-gran small {
+  display: block;
+}
+
+.boto-gran strong {
+  font-size: 1.3rem;
+  line-height: 1.25;
+}
+
+.boto-gran small {
+  margin-top: 4px;
+  font-size: 0.95rem;
+}
+
+.boto-gran-icona {
+  font-size: 2.4rem;
+  line-height: 1;
+}
+
+.boto-gran-fletxa {
+  margin-left: auto;
+  font-size: 1.4rem;
+}
+
+@media (max-width: 760px) {
+  .hero-botons {
+    grid-template-columns: 1fr;
+  }
+
+  .boto-gran {
+    padding: 20px;
+    gap: 14px;
+  }
+
+  .boto-gran strong {
+    font-size: 1.15rem;
   }
 }

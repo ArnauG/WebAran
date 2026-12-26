@@ -13,14 +13,15 @@
       <a class="brand" href="index.html">Aran<span>.</span></a>
       <nav class="main-nav" aria-label="Navegació principal">
         <a href="index.html">🏠 Inici</a>
-        <a class="active" href="arbre.html">🌳 El meu arbre</a>
+        <a href="arbre.html">🌳 El meu arbre</a>
+        <a class="active" href="projectes.html">🚀 Projectes</a>
       </nav>
     </div>
   </header>
 
   <main class="container">
     <section class="page-intro">
-      <p class="eyebrow"><a class="text-link" href="arbre.html">← Torna al meu arbre</a></p>
+      <p class="eyebrow"><a class="text-link" href="projectes.html">← Torna als projectes</a></p>
       <h1>🌌 Projecte aurores</h1>
       <p>Una app per saber si podràs veure una aurora des d'on ets.</p>
     </section>
@@ -41,7 +42,7 @@
 .aurp .grid{display:grid;gap:16px;margin-top:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
 .aurp .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
 .aurp .card p{font-size:15px}
-.aurp .tag{font-size:13px;font-weight:600}
+.aurp .tag{font-size:13px;font-weight:600;padding:0;background:none}
 .aurp .lila{color:var(--lila)}.aurp .verd{color:var(--verd)}.aurp .or{color:var(--or)}
 .aurp .demo{display:flex;flex-wrap:wrap;gap:32px;align-items:center;margin-top:24px}
 .aurp .demo svg{flex:0 0 auto;width:min(340px,100%);height:auto}
@@ -71,7 +72,7 @@
 
 <div class="blk">
 <p class="eb">El problema</p>
-<h2>Hi ha aurora no vol dir que la vegis</h2>
+<h2>Que hi hagi aurora no vol dir que la vegis</h2>
 <div class="grid">
 <div class="card"><h3>Condicions locals</h3><p>L’aurora pot estar activa i no veure’s per culpa dels núvols, la Lluna plena, la llum de ciutat o perquè encara no és prou fosc.</p></div>
 <div class="card"><h3>L’índex Kp es queda curt</h3><p>Està limitat a 9 i, en les tempestes extremes, no distingeix entre «molt fort» i «històric». Per això l’app fa servir l’índex HP30, que no té sostre.</p></div>
@@ -113,7 +114,7 @@
 <tr><td class="lila">Índex HP30</td><td>Activitat geomagnètica, sense sostre</td><td>Space Weather Live</td></tr>
 <tr><td class="lila">Camp interplanetari Bz</td><td>Si és negatiu (sud), entra energia a la magnetosfera</td><td>Space Weather Live</td></tr>
 <tr><td class="lila">Velocitat del vent solar</td><td>En km/s; potencia l’efecte d’un Bz negatiu</td><td>Space Weather Live</td></tr>
-<tr><td class="lila">Distància a l’aurora</td><td>Quant lluny és el punt on es produeix l’aurora</td><td>Google Maps / Aurora Reach</td></tr>
+<tr><td class="lila">Distància a l’aurora</td><td>A quina distància és el punt on es produeix l’aurora</td><td>Google Maps / Aurora Reach</td></tr>
 <tr><td class="verd">Nuvolositat</td><td>% de cel cobert, per hora i lloc</td><td>Google WeatherNext 3</td></tr>
 <tr><td class="verd">Altura del Sol</td><td>Si ja és prou fosc</td><td>Càlcul astronòmic</td></tr>
 <tr><td class="verd">Il·luminació lunar</td><td>Contrast de les aurores febles</td><td>Càlcul astronòmic</td></tr>
@@ -181,7 +182,61 @@
 </script>
 </section>
 
-    <p style="margin:32px 0"><a class="text-link" href="arbre.html">← Torna al meu arbre</a></p>
+    <section class="maths-panel" aria-labelledby="presentacio-title">
+      <h2 id="presentacio-title">📊 Presentació del projecte</h2>
+      <p class="muted">La proposta en 10 diapositives: el problema, els indicadors, el càlcul i el pla de treball.</p>
+      <figure class="maths-photo">
+        <a href="imatges/aurores/presentacio-aurores.pdf"><img src="imatges/aurores/presentacio-aurores-mini.webp" width="1000" height="562" loading="lazy" alt="Portada de la presentació: Caçar aurores, siguis on siguis"></a>
+      </figure>
+      <p class="maths-back"><a class="text-link" href="imatges/aurores/presentacio-aurores.pdf">Obre la presentació (PDF) →</a></p>
+    </section>
+
+    <section class="maths-panel" aria-labelledby="pantalles-title">
+      <h2 id="pantalles-title">📱 Com es veurà l'app</h2>
+      <p class="muted">Dos exemples de la pantalla final. Clica una pantalla per obrir el PDF.</p>
+
+      <div class="photo-grid photo-grid-sencera">
+        <figure>
+          <a href="imatges/aurores/pantalla-bona-nit.pdf"><img src="imatges/aurores/pantalla-bona-nit-mini.webp" width="640" height="2001" loading="lazy" alt="Pantalla de l'app amb un 59% de probabilitat de veure l'aurora"></a>
+          <figcaption>Una bona nit: 59% de probabilitat (PDF)</figcaption>
+        </figure>
+        <figure>
+          <a href="imatges/aurores/pantalla-probabilitat-baixa.pdf"><img src="imatges/aurores/pantalla-probabilitat-baixa-mini.webp" width="640" height="2001" loading="lazy" alt="Pantalla de l'app amb un 0% de probabilitat a Barcelona"></a>
+          <figcaption>Una nit dolenta a Barcelona: 0% (PDF)</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="maths-panel" aria-labelledby="esquemes-title">
+      <h2 id="esquemes-title">🗺️ Esquemes</h2>
+      <p class="muted">Clica un esquema per veure'l més gran.</p>
+
+      <div class="photo-grid photo-grid-sencera">
+        <figure>
+          <a href="imatges/aurores/esquema-fonts.webp"><img src="imatges/aurores/esquema-fonts-mini.webp" width="800" height="800" loading="lazy" alt="Esquema: clima espacial i condicions locals donen la probabilitat final"></a>
+          <figcaption>Els vuit indicadors i d'on surten</figcaption>
+        </figure>
+        <figure>
+          <a href="imatges/aurores/esquema-app.webp"><img src="imatges/aurores/esquema-app-mini.webp" width="800" height="725" loading="lazy" alt="Esquema de les capes de l'app: fonts, ingestió, base de dades, motor de càlcul, API i app mòbil"></a>
+          <figcaption>L'app, de les dades a les notificacions</figcaption>
+        </figure>
+        <figure>
+          <a href="imatges/aurores/esquema-calcul.webp"><img src="imatges/aurores/esquema-calcul-mini.webp" width="800" height="1047" loading="lazy" alt="Esquema detallat: escales de puntuació de 0 a 1 i els quatre passos del càlcul"></a>
+          <figcaption>El motor de càlcul, pas a pas</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="maths-panel" aria-labelledby="assignatures-title">
+      <h2 id="assignatures-title">🌳 Assignatures relacionades</h2>
+      <ul class="clean-list related-list">
+        <li>💻 <a class="text-link" href="programming.html">Programming →</a> <span class="muted">Els continguts per programar i fer webs.</span></li>
+        <li>🌍 <a class="text-link" href="environmental-science.html">Environmental Science →</a> <span class="muted">Clima espacial, atmosfera, Sol i Lluna, i contaminació lumínica.</span></li>
+        <li>🔢 <a class="text-link" href="matematiques.html">Maths →</a> <span class="muted">Els càlculs i les escales que combinen els vuit indicadors.</span></li>
+      </ul>
+    </section>
+
+    <p style="margin:32px 0"><a class="text-link" href="projectes.html">← Torna als projectes</a></p>
   </main>
 
   <footer class="site-footer">
